@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous Robot Navigation Simulator
 
 A Python-based robotics simulation for autonomous navigation using path planning algorithms.
@@ -31,3 +32,7 @@ Robotics Engineering
 Mechatronics Engineering  
 Autonomous Systems  
 AI Robotics
+=======
+# autonomous-robot-navigation-simulator
+Python-based robotics simulator implementing A* path planning and autonomous navigation.
+>>>>>>> 1f1bcaffdacb877dfb7e0e6a000d3605f39ceaa0
